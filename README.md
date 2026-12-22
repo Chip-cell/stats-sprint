@@ -91,3 +91,7 @@ engines. After changing a lesson, run `python3 tools/build_pages.py` to rebuild 
 
 One self-contained file. Open `index.html` in a browser, or serve the folder with any
 static host. Live at https://chip-cell.github.io/stats-sprint/
+
+## Solved examples
+
+The pages in `guides/` are generated from `tools/guides.py`. After changing them run `python3 tools/build_pages.py`.

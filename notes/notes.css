@@ -492,6 +492,9 @@ td:first-child{font-weight:550}
 .toc h2{font-size:14px;margin-bottom:7px}.toc ol{padding-left:22px}.toc li{margin:4px 0}
 .note{background:var(--panel);border:1px solid var(--line);border-radius:var(--r-l);padding:18px;margin-bottom:16px;font-size:inherit;color:inherit}
 .note{scroll-margin-top:62px}
+.note .tw table{min-width:0}
+.note .tw th,.note .tw td{white-space:normal}
+@media(max-width:560px){.note .tw th,.note .tw td{padding:8px 9px;font-size:14px}.note .tw th{letter-spacing:0;text-transform:none;font-size:12.5px}}
 .note>h2{font-size:20px;line-height:1.3;margin-bottom:10px}
 a.btn{display:inline-block;text-decoration:none}
 .pn{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;margin:24px 0}

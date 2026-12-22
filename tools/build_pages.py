@@ -1,6 +1,8 @@
 """Rebuild the notes pages and sitemap from the lessons inside index.html.
-Run from the repo root after changing any lesson:  python3 tools/build_pages.py"""
-import datetime, html, json, os, re
+Run from the repo root after changing any lesson or guide:  python3 tools/build_pages.py"""
+import datetime, html, json, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from guides import G
 
 BASE = 'https://chip-cell.github.io/stats-sprint/'
 src = open('index.html', encoding='utf-8').read()
@@ -26,6 +28,9 @@ open('notes/notes.css', 'w', encoding='utf-8').write(css + '''
 .toc h2{font-size:14px;margin-bottom:7px}.toc ol{padding-left:22px}.toc li{margin:4px 0}
 .note{background:var(--panel);border:1px solid var(--line);border-radius:var(--r-l);padding:18px;margin-bottom:16px;font-size:inherit;color:inherit}
 .note{scroll-margin-top:62px}
+.note .tw table{min-width:0}
+.note .tw th,.note .tw td{white-space:normal}
+@media(max-width:560px){.note .tw th,.note .tw td{padding:8px 9px;font-size:14px}.note .tw th{letter-spacing:0;text-transform:none;font-size:12.5px}}
 .note>h2{font-size:20px;line-height:1.3;margin-bottom:10px}
 a.btn{display:inline-block;text-decoration:none}
 .pn{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;margin:24px 0}
@@ -38,7 +43,7 @@ mods = [(int(k), m) for k, m in D['modules'].items()]
 name = {k: slug(m['title']) + '.html' for k, m in mods}
 assert len(set(name.values())) == len(name)
 
-def shell(title, desc, url, body, ld):
+def shell(title, desc, url, body, ld, css='notes.css', home=('./', 'All notes')):
     return f'''<!doctype html>
 <html lang="en">
 <head>
@@ -56,12 +61,12 @@ def shell(title, desc, url, body, ld):
 <meta name="twitter:card" content="summary_large_image">
 {icon}
 {fonts}
-<link rel="stylesheet" href="notes.css">
+<link rel="stylesheet" href="{css}">
 <script>try{{var t=localStorage.getItem("bstat-theme");if(t)document.documentElement.setAttribute("data-theme",t)}}catch(e){{}}</script>
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 </head>
 <body>
-<header class="topbar"><div class="topbar-in"><a class="brand" href="../"><span class="brand-txt">Stats <em>Sprint</em></span></a><div class="spacer"></div><a href="./">All notes</a></div></header>
+<header class="topbar"><div class="topbar-in"><a class="brand" href="../"><span class="brand-txt">Stats <em>Sprint</em></span></a><div class="spacer"></div><a href="{home[0]}">{home[1]}</a></div></header>
 <main class="wrap">
 {body}
 <p class="foot">{FOOT}</p>
@@ -103,17 +108,43 @@ for p in sorted({m['part'] for _, m in mods}):
     c = next(m['course'] for _, m in mods if m['part'] == p)
     body += (f'<article class="note"><h2>{esc(c)}{" &middot; " + EXTRA[p] if p in EXTRA else ""}</h2><ul style="padding-left:20px">' +
              ''.join(f'<li style="margin-bottom:8px"><a href="{name[k]}"><b>{esc(m["title"])}</b></a><br>{esc(m["sub"])}</li>' for k, m in mods if m['part'] == p) + '</ul></article>')
-body += f'<p><a class="btn" href="../">Practise {len(D["questions"])} questions</a></p>'
+body += f'<p><a class="btn" href="../">Practise {len(D["questions"])} questions</a></p><p style="margin-top:14px"><a href="../guides/">See solved examples, step by step</a></p>'
 url = BASE + 'notes/'
 desc = 'Free business statistics notes for IIM Bangalore BBA DBE students: probability, distributions, hypothesis testing, regression, forecasting and quality control.'
 open('notes/index.html', 'w', encoding='utf-8').write(shell('Business Statistics Notes for IIM Bangalore BBA DBE | Stats Sprint', desc, url, body,
     {'@context': 'https://schema.org', '@graph': [{'@type': 'CollectionPage', 'name': 'Business statistics notes', 'url': url, 'description': desc}, crumbs(('Stats Sprint', BASE), ('Notes', url))]}))
 
-urls = [BASE, BASE + 'notes/'] + [BASE + 'notes/' + name[k] for k, _ in mods]
+# Solved-example guides (content in tools/guides.py)
+os.makedirs('guides', exist_ok=True)
+for f in os.listdir('guides'):
+    if f.endswith('.html'): os.remove('guides/' + f)
+mod = dict(mods)
+GS = dict(css='../notes/notes.css', home=('./', 'All solved examples'))
+for g in G:
+    url = BASE + 'guides/' + g['slug'] + '.html'
+    m, nq = mod[g['mod']], sum(q['mod'] == g['mod'] for q in D['questions'])
+    body = (f'<p class="crumb"><a href="../">Stats Sprint</a> &rsaquo; <a href="./">Solved examples</a></p><h1 class="note-h1">{g["h1"]}</h1><p class="lead">{g["lead"]}</p>'
+            '<nav class="toc"><h2>On this page</h2><ol>' + ''.join(f'<li><a href="#s{i}">{h}</a></li>' for i, (h, _) in enumerate(g['sections'], 1)) + '</ol></nav>'
+            + ''.join(f'<article class="note" id="s{i}"><h2>{h}</h2><div class="lesson-body">{b}</div></article>' for i, (h, b) in enumerate(g['sections'], 1))
+            + f'<article class="note"><h2>Now try it yourself</h2><p style="margin-bottom:14px">Practise {nq} questions on this topic with full solutions. It is free, with no sign-up.</p><p><a class="btn" href="../#m{g["mod"]}">Start practising</a></p><p style="margin-top:14px"><a href="../notes/{name[g["mod"]]}">Read the full notes: {esc(m["title"])}</a></p></article>'
+            + '<nav class="toc"><h2>More solved examples</h2><ul style="padding-left:20px">' + ''.join(f'<li><a href="{o["slug"]}.html">{o["h1"]}</a></li>' for o in G if o is not g) + '</ul></nav>')
+    ld = {'@context': 'https://schema.org', '@graph': [
+        {'@type': 'LearningResource', 'name': html.unescape(g['h1']), 'description': g['desc'], 'url': url, 'inLanguage': 'en', 'learningResourceType': 'Worked example',
+         'educationalLevel': 'Undergraduate', 'isAccessibleForFree': True, 'isPartOf': {'@type': 'WebSite', 'name': 'Stats Sprint', 'url': BASE}},
+        crumbs(('Stats Sprint', BASE), ('Solved examples', BASE + 'guides/'), (html.unescape(g['h1']), url))]}
+    open('guides/' + g['slug'] + '.html', 'w', encoding='utf-8').write(shell(g['title'], g['desc'], url, body, ld, **GS))
+url = BASE + 'guides/'
+desc = 'Business statistics problems solved step by step: hypothesis tests, ANOVA, chi-square, confidence intervals, regression and non-parametric tests.'
+body = ('<p class="crumb"><a href="../">Stats Sprint</a> &rsaquo; Solved examples</p><h1 class="note-h1">Statistics solved examples</h1><p class="lead">Full problems worked by hand, one step at a time.</p><article class="note"><ul style="padding-left:20px">'
+        + ''.join(f'<li style="margin-bottom:10px"><a href="{g["slug"]}.html"><b>{g["h1"]}</b></a><br>{g["desc"]}</li>' for g in G) + '</ul></article><p><a href="../notes/">Read the full notes</a></p>')
+open('guides/index.html', 'w', encoding='utf-8').write(shell('Statistics Solved Examples, Step by Step | Stats Sprint', desc, url, body,
+    {'@context': 'https://schema.org', '@graph': [{'@type': 'CollectionPage', 'name': 'Statistics solved examples', 'url': url, 'description': desc}, crumbs(('Stats Sprint', BASE), ('Solved examples', url))]}, css='../notes/notes.css', home=('../notes/', 'All notes')))
+
+urls = [BASE, BASE + 'notes/'] + [BASE + 'notes/' + name[k] for k, _ in mods] + [BASE + 'guides/'] + [BASE + 'guides/' + g['slug'] + '.html' for g in G]
 open('sitemap.xml', 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     ''.join(f'  <url><loc>{u}</loc><lastmod>{today}</lastmod></url>\n' for u in urls) + '</urlset>\n')
 # Plain links at the foot of the app, so visitors and search engines can reach every page.
-links = ''.join(f'<a href="notes/{name[k]}">{esc(m["title"])}</a>' for k, m in mods)
+links = '<a href="guides/">Solved examples</a>' + ''.join(f'<a href="notes/{name[k]}">{esc(m["title"])}</a>' for k, m in mods)
 new = re.sub(r'(<!-- notes-links -->).*?(<!-- /notes-links -->)', lambda x: x.group(1) + links + x.group(2), src, flags=re.S)
 if new != src: open('index.html', 'w', encoding='utf-8', newline='').write(new)
 print(len(urls), 'pages')
