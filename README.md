@@ -3,7 +3,7 @@
 Interactive revision site for **Business Statistics for Entrepreneurs** (IIM Bangalore),
 covering all four courses — BS1, BS2, BS3 and BS4.
 
-103 lessons of condensed notes and **314 practice questions**, every one with worked
+103 lessons of condensed notes and **294 practice questions**, every one with worked
 solutions. Each lesson opens with a plain-language explanation before any formula
 appears, and every lesson carries at least one worked example.
 
@@ -19,7 +19,7 @@ Papers of 1 February and 29 March 2026.
    variance, linear combinations, Bernoulli, Binomial, Poisson
 4. **Continuous Distributions** — Uniform, Exponential, Normal, normal approximation
 
-## Business Statistics 2 — 147 questions
+## Business Statistics 2 — 127 questions
 
 The 24 May 2026 paper plus the September 2026 quiz bank.
 
@@ -62,6 +62,9 @@ Advanced Statistics for Business (DS41x), with the December 2026 quiz.
 - **Mock exam** — 35 mixed questions on a 60-minute timer, with question palette,
   flagging and a graded review naming your weakest topics. Whole papers can also be
   sat individually
+- **Redo my mistakes** — wrong answers from practice and mock exams are collected and come
+  back until you get them right. Any single module can also be restarted
+- **Exam history** — past mock scores are kept, and a running exam survives a refresh
 - **Model-picker drill** — real question stems with the arithmetic stripped out
 - **111 formula flashcards** — anything you flag comes back until it sticks
 - **Calculators** — binomial, Poisson (with rate conversion), normal, exponential,
