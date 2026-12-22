@@ -3,20 +3,19 @@
 Interactive revision site for **Business Statistics for Entrepreneurs** (IIM Bangalore),
 covering all four courses — BS1, BS2, BS3 and BS4.
 
-103 lessons of condensed notes and **294 practice questions**, every one with worked
+123 lessons of condensed notes and **325 practice questions**, every one with worked
 solutions. Each lesson opens with a plain-language explanation before any formula
 appears, and every lesson carries at least one worked example.
 
-## Business Statistics 1 — 70 questions
+## Business Statistics 1 — 86 questions
 
-Papers of 1 February and 29 March 2026.
+Papers of 1 February and 29 March 2026 (70 questions), plus 16 extra practice questions.
 
 1. **Descriptive Statistics** — data types and scales, charts, centre, position, spread,
    z-scores and outliers
-2. **Probability** — addition and multiplication laws, conditional probability,
-   independence, two-way tables, Bayes
-3. **Random Variables & Discrete Distributions** — probability tables, expectation and
-   variance, linear combinations, Bernoulli, Binomial, Poisson
+2. **Probability & Random Variables** — probability laws, two-way tables, Bayes, expectation
+   and variance, linear combinations
+3. **Discrete Probability Distributions** — portfolios, Bernoulli, Binomial, Poisson
 4. **Continuous Distributions** — Uniform, Exponential, Normal, normal approximation
 
 ## Business Statistics 2 — 127 questions
@@ -33,7 +32,7 @@ The 24 May 2026 paper plus the September 2026 quiz bank.
 4. **Hypothesis Testing** — H0 and Ha, Type 1 and Type 2 errors, p-values, tests for
    mean, proportion and variance, covariance and correlation
 
-## Business Statistics 3 — 67 questions
+## Business Statistics 3 — 82 questions
 
 1. **ANOVA & Chi-squared Tests** — one-way ANOVA, sums of squares, the F-test, post-hoc
    analysis, goodness-of-fit for multinomial, binomial, normal and exponential data,
@@ -62,11 +61,13 @@ Advanced Statistics for Business (DS41x), with the December 2026 quiz.
 - **Mock exam** — 35 mixed questions on a 60-minute timer, with question palette,
   flagging and a graded review naming your weakest topics. Whole papers can also be
   sat individually
+- **Exam planner** — set an exam date per subject and get a short list for today
+- **Move my progress** — a copy-and-paste code carries progress to another device, no account
 - **Redo my mistakes** — wrong answers from practice and mock exams are collected and come
   back until you get them right. Any single module can also be restarted
 - **Exam history** — past mock scores are kept, and a running exam survives a refresh
 - **Model-picker drill** — real question stems with the arithmetic stripped out
-- **111 formula flashcards** — anything you flag comes back until it sticks
+- **111 formula flashcards** — cards you mark are remembered and come first next time
 - **Calculators** — binomial, Poisson (with rate conversion), normal, exponential,
   uniform, and descriptive statistics from pasted data
 - **Reference tables** — full formula sheet, Z table, t and chi-square critical values

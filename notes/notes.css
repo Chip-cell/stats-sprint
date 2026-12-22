@@ -206,6 +206,24 @@ code,.mono{font-family:var(--mono);font-size:.9em;font-variant-ligatures:none}
 #v-exam.on ~ .sitefoot{display:none}
 .sitefoot h2{font-size:14px;color:var(--ink-2);margin-bottom:9px}
 .sitefoot nav{display:flex;flex-wrap:wrap;gap:8px 16px;margin-bottom:14px}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin:4px 0 16px}
+.tabs button{--c:var(--h-pine);font:inherit;font-size:15px;font-weight:700;padding:10px 4px 8px;border-radius:var(--r);border:1px solid var(--line);background:var(--panel);color:var(--ink-2);cursor:pointer}
+.tabs button small{display:block;font-size:11.5px;font-weight:500;color:var(--ink-3);margin-top:1px}
+.tabs button.t2{--c:var(--h-violet)} .tabs button.t3{--c:var(--h-denim)} .tabs button.t4{--c:var(--h-crimson)}
+.tabs button[aria-current=true]{border-color:var(--c);color:var(--c);background:color-mix(in srgb,var(--c) 14%,var(--panel))}
+.course{display:none}.course.on{display:block}
+#examHist{margin-top:34px}
+.plan{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:13px 15px;margin-bottom:20px;font-size:14.5px}
+.plan .ph{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+.plan .ph b{font-size:15.5px}
+.plan label{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.plan input{font:inherit;font-size:16px;padding:6px 9px;border-radius:8px;border:1px solid var(--line);background:var(--panel-2);color:var(--ink)}
+.plan ol{padding-left:0;list-style:none;margin:11px 0 0;display:grid;gap:7px}
+.plan li button{width:100%;font:inherit;font-size:14.5px;text-align:left;padding:10px 12px;border-radius:8px;border:1px solid var(--line);background:var(--panel-2);color:var(--ink);cursor:pointer}
+.plan li button:hover{border-color:var(--accent)}
+.linkbtn{font:inherit;font-size:13.5px;background:none;border:0;padding:4px 0;color:var(--accent);text-decoration:underline;text-underline-offset:2px;cursor:pointer}
+#v-sync textarea{width:100%;font-family:var(--mono);font-size:16px;padding:10px;border-radius:var(--r);border:1px solid var(--line);background:var(--panel);color:var(--ink);margin:9px 0;word-break:break-all}
+#v-sync .qcard h2{font-size:17px;margin-bottom:6px}
 .toolgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(156px,1fr));gap:11px;margin-top:12px}
 .tool{
   background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:13px 14px;cursor:pointer;
