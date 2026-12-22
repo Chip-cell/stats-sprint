@@ -1,9 +1,9 @@
-﻿# Stats Sprint
+# Stats Sprint
 
 Interactive revision site for **Business Statistics for Entrepreneurs** (IIM Bangalore),
-covering all three courses — BS1, BS2 and BS3.
+covering all four courses — BS1, BS2, BS3 and BS4.
 
-92 lessons of condensed notes and **284 practice questions**, every one with worked
+103 lessons of condensed notes and **314 practice questions**, every one with worked
 solutions. Each lesson opens with a plain-language explanation before any formula
 appears, and every lesson carries at least one worked example.
 
@@ -45,6 +45,15 @@ The 24 May 2026 paper plus the September 2026 quiz bank.
 4. **Multiple Linear Regression 2** — dummy variables and the (k-1) rule, parallel
    regressions, interaction terms and moderation
 
+## Business Statistics 4 — 30 questions
+
+Advanced Statistics for Business (DS41x), with the December 2026 quiz.
+
+1. **Non-Parametric Methods** — chi-square independence, goodness of fit, Wilcoxon, Mann-Whitney
+2. **Advanced Regression Methods** — assumptions, logistic and curved models, variable selection
+3. **Predictive Analysis** — accuracy metrics, seasonality, smoothing, AR models
+4. **Statistics in Quality Management** — errors, decision theory, control charts, Six Sigma, DOE
+
 ## Features
 
 - Formulas badged GIVEN / DERIVED / NOT GIVEN so you know what has to be memorised
@@ -54,7 +63,7 @@ The 24 May 2026 paper plus the September 2026 quiz bank.
   flagging and a graded review naming your weakest topics. Whole papers can also be
   sat individually
 - **Model-picker drill** — real question stems with the arithmetic stripped out
-- **57 formula flashcards** — anything you flag comes back until it sticks
+- **111 formula flashcards** — anything you flag comes back until it sticks
 - **Calculators** — binomial, Poisson (with rate conversion), normal, exponential,
   uniform, and descriptive statistics from pasted data
 - **Reference tables** — full formula sheet, Z table, t and chi-square critical values
