@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Descriptive Statistics Notes | Business Statistics 1</title>
+<meta name="description" content="Descriptive Statistics: 6 short lessons with formulas. Data structures, measurement scales, visual summaries, central tendency, dispersion, and outlier fences.">
+<link rel="canonical" href="https://chip-cell.github.io/stats-sprint/notes/descriptive-statistics.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Stats Sprint">
+<meta property="og:title" content="Descriptive Statistics Notes | Business Statistics 1">
+<meta property="og:description" content="Descriptive Statistics: 6 short lessons with formulas. Data structures, measurement scales, visual summaries, central tendency, dispersion, and outlier fences.">
+<meta property="og:url" content="https://chip-cell.github.io/stats-sprint/notes/descriptive-statistics.html">
+<meta property="og:image" content="https://chip-cell.github.io/stats-sprint/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230B5D4E'/%3E%3Cpath d='M6 23c3.2 0 3.4-11 5.6-11S14 21 16 21s2.2-9 4.4-9S23 23 26 23' stroke='%23FCFDFC' stroke-width='2.1' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='16' cy='21' r='1.9' fill='%23FCFDFC'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Archivo:wght@400..700&family=JetBrains+Mono:wght@400;700&display=swap">
+<link rel="stylesheet" href="notes.css">
+<script>try{var t=localStorage.getItem("bstat-theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "name": "Descriptive Statistics", "description": "Descriptive Statistics: 6 short lessons with formulas. Data structures, measurement scales, visual summaries, central tendency, dispersion, and outlier fences.", "url": "https://chip-cell.github.io/stats-sprint/notes/descriptive-statistics.html", "inLanguage": "en", "learningResourceType": "Lecture notes", "educationalLevel": "Undergraduate", "isAccessibleForFree": true, "teaches": ["Data Structures & Collection Methods", "Types of Data & Measurement Scales", "Summarizing & Visualizing Data", "Measures of Central Tendency", "Measures of Dispersion & Variability", "Relative Location, Z-Scores & Outliers"], "isPartOf": {"@type": "WebSite", "name": "Stats Sprint", "url": "https://chip-cell.github.io/stats-sprint/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Stats Sprint", "item": "https://chip-cell.github.io/stats-sprint/"}, {"@type": "ListItem", "position": 2, "name": "Notes", "item": "https://chip-cell.github.io/stats-sprint/notes/"}, {"@type": "ListItem", "position": 3, "name": "Descriptive Statistics", "item": "https://chip-cell.github.io/stats-sprint/notes/descriptive-statistics.html"}]}]}</script>
+</head>
+<body>
+<header class="topbar"><div class="topbar-in"><a class="brand" href="../"><span class="brand-txt">Stats <em>Sprint</em></span></a><div class="spacer"></div><a href="./">All notes</a></div></header>
+<main class="wrap">
+<p class="crumb"><a href="../">Stats Sprint</a> &rsaquo; <a href="./">Notes</a> &rsaquo; Descriptive Statistics</p><span class="subj s1">Business Statistics 1</span><h1 class="note-h1">Descriptive Statistics</h1><p class="lead">Data structures, measurement scales, visual summaries, central tendency, dispersion, and outlier fences. Revision notes for Business Statistics 1, Module 01.</p><p style="margin-bottom:22px"><a class="btn" href="../#m1">Practise 6 questions on this</a></p><nav class="toc"><h2>On this page</h2><ol><li><a href="#l1">Data Structures &amp; Collection Methods</a></li><li><a href="#l2">Types of Data &amp; Measurement Scales</a></li><li><a href="#l3">Summarizing &amp; Visualizing Data</a></li><li><a href="#l4">Measures of Central Tendency</a></li><li><a href="#l5">Measures of Dispersion &amp; Variability</a></li><li><a href="#l6">Relative Location, Z-Scores &amp; Outliers</a></li></ol></nav><article class="note" id="l1"><h2>Data Structures &amp; Collection Methods</h2><div class="lesson-body"><p>Core definitions used to structure quantitative business data:</p>
+<ul>
+  <li><b>Element:</b> The individual entity on which data is collected (e.g., a customer, household, or firm).</li>
+  <li><b>Variable:</b> A characteristic of interest measured for each element.</li>
+  <li><b>Observation:</b> The set of all measurements gathered for a single element (one row in a table).</li>
+  <li><b>Data Set:</b> The complete compilation of observations across all variables.</li>
+</ul>
+<div class="tw"><table><thead><tr><th>Collection Type</th><th>Definition</th><th>Application</th></tr></thead><tbody><tr><td>Cross-Sectional</td><td>Data collected at the same or approximately the same single point in time.</td><td>Customer satisfaction surveys, Census 2026.</td></tr><tr><td>Time Series</td><td>Data collected over multiple successive time intervals.</td><td>Monthly revenue, daily stock prices.</td></tr><tr><td>Observational</td><td>Recording variables without experimental intervention.</td><td>Tracking retail store footfall.</td></tr><tr><td>Experimental</td><td>Manipulating an independent variable under controlled conditions.</td><td>A/B landing page testing.</td></tr></tbody></table></div></div></article><article class="note" id="l2"><h2>Types of Data &amp; Measurement Scales</h2><div class="lesson-body"><p>Data falls into two broad types: <b>Qualitative (Categorical)</b> and <b>Quantitative (Numeric)</b>.</p>
+<div class="tw"><table><thead><tr><th>Scale</th><th>Category</th><th>Properties</th><th>Examples</th></tr></thead><tbody><tr><td>Nominal</td><td>Qualitative</td><td>Labels or names; no intrinsic ranking or mathematical distance.</td><td>Gender, Store Name, Customer ID.</td></tr><tr><td>Ordinal</td><td>Qualitative</td><td>Rank-ordered labels; distances between ranks are unequal or unknown.</td><td>Satisfaction ratings (Poor, Fair, Good), Size (S/M/L).</td></tr><tr><td>Interval</td><td>Quantitative</td><td>Fixed measurement unit; zero point is arbitrary (ratios invalid).</td><td>Temperature (°C/°F), Calendar Years, Standardized Test Scores.</td></tr><tr><td>Ratio</td><td>Quantitative</td><td>Fixed unit with an absolute true zero (indicates complete absence).</td><td>Revenue, Salary, Distance, Weight, Age.</td></tr></tbody></table></div>
+<div class="callout c-tip"><div class="c-head">The Zero Test</div><div class="c-body">If "0" represents a complete absence of the measured attribute and ratios are meaningful (e.g., ₹200 is twice ₹100), the scale is <b>Ratio</b>. If zero is arbitrary (e.g., 0°C does not mean "no temperature"), it is <b>Interval</b>.</div></div></div></article><article class="note" id="l3"><h2>Summarizing &amp; Visualizing Data</h2><div class="lesson-body"><p>Standard visual frameworks based on variable type:</p>
+<ul>
+  <li><b>Categorical Summaries:</b> Frequency Distributions, Relative Frequency (<code>Frequency / n</code>), and Percent Frequency (<code>Relative Frequency × 100</code>). Represented visually via <b>Bar Charts</b> (distinct gaps) and <b>Pie Charts</b>.</li>
+  <li><b>Quantitative Summaries:</b> <b>Histograms</b> (bars touch to denote continuous bins; reveals skewness) and <b>Scatter Plots</b> (bivariate relationship with trend lines).</li>
+  <li><b>Comparative Charts:</b> Side-by-side bar charts compare cross-category metrics; stacked bar charts display total composition.</li>
+</ul></div></article><article class="note" id="l4"><h2>Measures of Central Tendency</h2><div class="lesson-body"><p>Calculations identifying the center of a numeric distribution:</p>
+<div class="fchips">
+  <div class="fchip"><div class="fchip-top"><span class="fchip-label">Mean (x̄)</span><span class="badge b-given">GIVEN</span></div><code>x̄ = Σxᵢ / n</code></div>
+  <div class="fchip"><div class="fchip-top"><span class="fchip-label">Weighted Mean</span><span class="badge b-notgiven">NOT GIVEN</span></div><code>x̄_w = Σ(wᵢ · xᵢ) / Σwᵢ</code></div>
+  <div class="fchip"><div class="fchip-top"><span class="fchip-label">Percentile Location</span><span class="badge b-given">GIVEN</span></div><code>L_p = (p / 100) · (n + 1)</code></div>
+</div>
+<ul>
+  <li><b>Median:</b> Middle value of sorted data. For odd <i>n</i>, take the center; for even <i>n</i>, average the middle two. Robust against outliers.</li>
+  <li><b>Mode:</b> Most frequent value; can be unimodal, bimodal, or multimodal.</li>
+  <li><b>Excel Formulas:</b> <code>=AVERAGE()</code>, <code>=MEDIAN()</code>, <code>=MODE.SNGL()</code>, <code>=PERCENTILE.EXC(range, k)</code>.</li>
+</ul></div></article><article class="note" id="l5"><h2>Measures of Dispersion &amp; Variability</h2><div class="lesson-body"><p>Quantifying spread around the central value:</p>
+<div class="fchips">
+  <div class="fchip"><div class="fchip-top"><span class="fchip-label">Sample Variance (s²)</span><span class="badge b-given">GIVEN</span></div><code>s² = Σ(xᵢ − x̄)² / (n − 1)</code></div>
+  <div class="fchip"><div class="fchip-top"><span class="fchip-label">Std Deviation (s)</span><span class="badge b-derived">DERIVED</span></div><code>s = √s²</code></div>
+  <div class="fchip"><div class="fchip-top"><span class="fchip-label">Coefficient of Variation</span><span class="badge b-notgiven">NOT GIVEN</span></div><code>CV = (s / x̄) · 100</code></div>
+  <div class="fchip"><div class="fchip-top"><span class="fchip-label">Interquartile Range</span><span class="badge b-notgiven">NOT GIVEN</span></div><code>IQR = Q3 − Q1</code></div>
+</div>
+<p>Excel formulas: <code>=VAR.S(range)</code> and <code>=STDEV.S(range)</code>. Use <b>CV</b> to compare volatility across datasets with different units or widely differing means.</p></div></article><article class="note" id="l6"><h2>Relative Location, Z-Scores &amp; Outliers</h2><div class="lesson-body"><p>Standardizing observations and setting outlier boundaries:</p>
+<div class="fchips">
+  <div class="fchip"><div class="fchip-top"><span class="fchip-label">Z-Score</span><span class="badge b-notgiven">NOT GIVEN</span></div><code>z = (xᵢ − x̄) / s</code></div>
+  <div class="fchip"><div class="fchip-top"><span class="fchip-label">Lower Fence</span><span class="badge b-notgiven">NOT GIVEN</span></div><code>Q1 − 1.5 · IQR</code></div>
+  <div class="fchip"><div class="fchip-top"><span class="fchip-label">Upper Fence</span><span class="badge b-notgiven">NOT GIVEN</span></div><code>Q3 + 1.5 · IQR</code></div>
+</div>
+<ul>
+  <li><b>Z-Score Standardization:</b> Standardized distributions have a mean of 0 and SD of 1. Any point with <code>|z| > 3</code> is an outlier. Excel: <code>=STANDARDIZE(x, mean, sd)</code>.</li>
+  <li><b>Box & Whisker Plot:</b> Displays the 5-number summary (Min, Q1, Median, Q3, Max). Fences define the bounds of the whiskers; data outside are flagged as outliers.</li>
+</ul></div></article><div class="pn"><span></span><a href="probability-and-random-variables.html">Probability &amp; Random Variables &rarr;</a></div>
+<p class="foot">Independent, student-made revision notes. Not affiliated with or endorsed by IIM Bangalore.</p>
+</main>
+</body>
+</html>

@@ -81,6 +81,11 @@ The official key marks the 0.50-0.75 band, which is the left tail, 0.5570
 (`CHISQ.DIST`). Both readings lead to the same decision — do not reject H0 — and the
 question carries a flag in the app showing both.
 
+## Notes pages
+
+Every module also has a plain page under `notes/`, so the lessons can be read, linked and found by search
+engines. After changing a lesson, run `python3 tools/build_pages.py` to rebuild them and `sitemap.xml`.
+
 ## Running it
 
 One self-contained file. Open `index.html` in a browser, or serve the folder with any

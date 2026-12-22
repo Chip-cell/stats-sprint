@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Discrete Probability Distributions Notes | Business Statistics 1</title>
+<meta name="description" content="Discrete Probability Distributions: 3 short lessons with formulas. Portfolio return models, Bernoulli trials, Binomial experiments, and the Poisson process.">
+<link rel="canonical" href="https://chip-cell.github.io/stats-sprint/notes/discrete-probability-distributions.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Stats Sprint">
+<meta property="og:title" content="Discrete Probability Distributions Notes | Business Statistics 1">
+<meta property="og:description" content="Discrete Probability Distributions: 3 short lessons with formulas. Portfolio return models, Bernoulli trials, Binomial experiments, and the Poisson process.">
+<meta property="og:url" content="https://chip-cell.github.io/stats-sprint/notes/discrete-probability-distributions.html">
+<meta property="og:image" content="https://chip-cell.github.io/stats-sprint/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230B5D4E'/%3E%3Cpath d='M6 23c3.2 0 3.4-11 5.6-11S14 21 16 21s2.2-9 4.4-9S23 23 26 23' stroke='%23FCFDFC' stroke-width='2.1' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='16' cy='21' r='1.9' fill='%23FCFDFC'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Archivo:wght@400..700&family=JetBrains+Mono:wght@400;700&display=swap">
+<link rel="stylesheet" href="notes.css">
+<script>try{var t=localStorage.getItem("bstat-theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "name": "Discrete Probability Distributions", "description": "Discrete Probability Distributions: 3 short lessons with formulas. Portfolio return models, Bernoulli trials, Binomial experiments, and the Poisson process.", "url": "https://chip-cell.github.io/stats-sprint/notes/discrete-probability-distributions.html", "inLanguage": "en", "learningResourceType": "Lecture notes", "educationalLevel": "Undergraduate", "isAccessibleForFree": true, "teaches": ["Two-Asset Portfolio Analysis", "The Bernoulli & Binomial Distributions", "The Poisson Distribution & Process"], "isPartOf": {"@type": "WebSite", "name": "Stats Sprint", "url": "https://chip-cell.github.io/stats-sprint/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Stats Sprint", "item": "https://chip-cell.github.io/stats-sprint/"}, {"@type": "ListItem", "position": 2, "name": "Notes", "item": "https://chip-cell.github.io/stats-sprint/notes/"}, {"@type": "ListItem", "position": 3, "name": "Discrete Probability Distributions", "item": "https://chip-cell.github.io/stats-sprint/notes/discrete-probability-distributions.html"}]}]}</script>
+</head>
+<body>
+<header class="topbar"><div class="topbar-in"><a class="brand" href="../"><span class="brand-txt">Stats <em>Sprint</em></span></a><div class="spacer"></div><a href="./">All notes</a></div></header>
+<main class="wrap">
+<p class="crumb"><a href="../">Stats Sprint</a> &rsaquo; <a href="./">Notes</a> &rsaquo; Discrete Probability Distributions</p><span class="subj s1">Business Statistics 1</span><h1 class="note-h1">Discrete Probability Distributions</h1><p class="lead">Portfolio return models, Bernoulli trials, Binomial experiments, and the Poisson process. Revision notes for Business Statistics 1, Module 03.</p><p style="margin-bottom:22px"><a class="btn" href="../#m3">Practise 21 questions on this</a></p><nav class="toc"><h2>On this page</h2><ol><li><a href="#l11">Two-Asset Portfolio Analysis</a></li><li><a href="#l12">The Bernoulli &amp; Binomial Distributions</a></li><li><a href="#l13">The Poisson Distribution &amp; Process</a></li></ol></nav><article class="note" id="l11"><h2>Two-Asset Portfolio Analysis</h2><div class="lesson-body"><p>Risk and return models for linear combinations of correlated assets:</p>
+<div class="fchips">
+  <div class="fchip"><div class="fchip-top"><span class="fchip-label">Portfolio Mean</span><span class="badge b-given">GIVEN</span></div><code>E(Z) = w₁E(X) + w₂E(Y)</code></div>
+  <div class="fchip"><div class="fchip-top"><span class="fchip-label">Portfolio Variance</span><span class="badge b-given">GIVEN</span></div><code>Var(Z) = w₁²σ_X² + w₂²σ_Y² + 2w₁w₂Cov(X,Y)</code></div>
+  <div class="fchip"><div class="fchip-top"><span class="fchip-label">Correlation (r)</span><span class="badge b-given">GIVEN</span></div><code>r = Cov(X,Y) / (σ_X · σ_Y)</code></div>
+</div>
+<p><b>Risk Diversification:</b> A negative correlation coefficient (<code>r < 0</code>) subtracts from total variance, minimizing portfolio risk.</p></div></article><article class="note" id="l12"><h2>The Bernoulli &amp; Binomial Distributions</h2><div class="lesson-body"><p>Models for discrete binary trials:</p>
+<ul>
+  <li><b>Bernoulli:</b> Single trial with success (1, prob <i>p</i>) or failure (0, prob <i>1 − p</i>). Mean = <code>p</code>, Variance = <code>p(1 − p)</code>.</li>
+  <li><b>Binomial Experiment Conditions:</b> Fixed <i>n</i> trials, binary outcomes, independent trials, and constant success probability <i>p</i>.</li>
+</ul>
+<div class="fchips">
+  <div class="fchip"><div class="fchip-top"><span class="fchip-label">Binomial PMF</span><span class="badge b-given">GIVEN</span></div><code>P(Y = y) = C(n,y) · pʸ · (1−p)ⁿ⁻ʸ</code></div>
+  <div class="fchip"><div class="fchip-top"><span class="fchip-label">Mean</span><span class="badge b-given">GIVEN</span></div><code>μ = n · p</code></div>
+  <div class="fchip"><div class="fchip-top"><span class="fchip-label">Variance</span><span class="badge b-given">GIVEN</span></div><code>σ² = n · p · (1 − p)</code></div>
+</div></div></article><article class="note" id="l13"><h2>The Poisson Distribution &amp; Process</h2><div class="lesson-body"><p>Counts occurrences across continuous intervals of time or space:</p>
+<div class="fchips">
+  <div class="fchip"><div class="fchip-top"><span class="fchip-label">Poisson PMF</span><span class="badge b-given">GIVEN</span></div><code>P(Y = y) = (e^(−λ) · λʸ) / y!</code></div>
+  <div class="fchip"><div class="fchip-top"><span class="fchip-label">Mean & Variance</span><span class="badge b-given">GIVEN</span></div><code>E(Y) = Var(Y) = λ</code></div>
+  <div class="fchip"><div class="fchip-top"><span class="fchip-label">Rate Scaling</span><span class="badge b-notgiven">NOT GIVEN</span></div><code>Λ = λ · T</code></div>
+</div>
+<ul>
+  <li><b>Poisson Process:</b> Arrivals in non-overlapping intervals are independent; arrival rate is proportional to interval length.</li>
+  <li><b>Binomial Limit:</b> When <i>n</i> is large and <i>p</i> is small, <code>Binomial(n, p) ≈ Poisson(λ = np)</code>.</li>
+</ul></div></article><div class="pn"><a href="probability-and-random-variables.html">&larr; Probability &amp; Random Variables</a><a href="continuous-probability-distributions.html">Continuous Probability Distributions &rarr;</a></div>
+<p class="foot">Independent, student-made revision notes. Not affiliated with or endorsed by IIM Bangalore.</p>
+</main>
+</body>
+</html>

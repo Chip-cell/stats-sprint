@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Probability &amp; Random Variables Notes | Business Statistics 1</title>
+<meta name="description" content="Probability &amp; Random Variables: 4 short lessons with formulas. Probability laws, Bayes&#x27; Theorem, discrete/continuous RV foundations, and linear combinations.">
+<link rel="canonical" href="https://chip-cell.github.io/stats-sprint/notes/probability-and-random-variables.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Stats Sprint">
+<meta property="og:title" content="Probability &amp; Random Variables Notes | Business Statistics 1">
+<meta property="og:description" content="Probability &amp; Random Variables: 4 short lessons with formulas. Probability laws, Bayes&#x27; Theorem, discrete/continuous RV foundations, and linear combinations.">
+<meta property="og:url" content="https://chip-cell.github.io/stats-sprint/notes/probability-and-random-variables.html">
+<meta property="og:image" content="https://chip-cell.github.io/stats-sprint/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230B5D4E'/%3E%3Cpath d='M6 23c3.2 0 3.4-11 5.6-11S14 21 16 21s2.2-9 4.4-9S23 23 26 23' stroke='%23FCFDFC' stroke-width='2.1' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='16' cy='21' r='1.9' fill='%23FCFDFC'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Archivo:wght@400..700&family=JetBrains+Mono:wght@400;700&display=swap">
+<link rel="stylesheet" href="notes.css">
+<script>try{var t=localStorage.getItem("bstat-theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "name": "Probability & Random Variables", "description": "Probability & Random Variables: 4 short lessons with formulas. Probability laws, Bayes' Theorem, discrete/continuous RV foundations, and linear combinations.", "url": "https://chip-cell.github.io/stats-sprint/notes/probability-and-random-variables.html", "inLanguage": "en", "learningResourceType": "Lecture notes", "educationalLevel": "Undergraduate", "isAccessibleForFree": true, "teaches": ["Fundamental Probability Rules", "Conditional Probability & Bayes' Theorem", "Random Variables: PMF, CDF & Moments", "Linear Combinations & i.i.d. Averages"], "isPartOf": {"@type": "WebSite", "name": "Stats Sprint", "url": "https://chip-cell.github.io/stats-sprint/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Stats Sprint", "item": "https://chip-cell.github.io/stats-sprint/"}, {"@type": "ListItem", "position": 2, "name": "Notes", "item": "https://chip-cell.github.io/stats-sprint/notes/"}, {"@type": "ListItem", "position": 3, "name": "Probability & Random Variables", "item": "https://chip-cell.github.io/stats-sprint/notes/probability-and-random-variables.html"}]}]}</script>
+</head>
+<body>
+<header class="topbar"><div class="topbar-in"><a class="brand" href="../"><span class="brand-txt">Stats <em>Sprint</em></span></a><div class="spacer"></div><a href="./">All notes</a></div></header>
+<main class="wrap">
+<p class="crumb"><a href="../">Stats Sprint</a> &rsaquo; <a href="./">Notes</a> &rsaquo; Probability &amp; Random Variables</p><span class="subj s1">Business Statistics 1</span><h1 class="note-h1">Probability &amp; Random Variables</h1><p class="lead">Probability laws, Bayes&#x27; Theorem, discrete/continuous RV foundations, and linear combinations. Revision notes for Business Statistics 1, Module 02.</p><p style="margin-bottom:22px"><a class="btn" href="../#m2">Practise 26 questions on this</a></p><nav class="toc"><h2>On this page</h2><ol><li><a href="#l7">Fundamental Probability Rules</a></li><li><a href="#l8">Conditional Probability &amp; Bayes&#x27; Theorem</a></li><li><a href="#l9">Random Variables: PMF, CDF &amp; Moments</a></li><li><a href="#l10">Linear Combinations &amp; i.i.d. Averages</a></li></ol></nav><article class="note" id="l7"><h2>Fundamental Probability Rules</h2><div class="lesson-body"><p>Basic laws of probability and event relationships:</p>
+<ul>
+  <li><b>Sample Space (S):</b> Set of all possible outcomes; probabilities sum to 1.</li>
+  <li><b>Complement Rule:</b> <code>P(A') = 1 − P(A)</code>.</li>
+  <li><b>Addition Law:</b> <code>P(A ∪ B) = P(A) + P(B) − P(A ∩ B)</code>.</li>
+  <li><b>Mutually Exclusive:</b> Events share no outcomes: <code>P(A ∩ B) = 0</code>, so <code>P(A ∪ B) = P(A) + P(B)</code>.</li>
+</ul></div></article><article class="note" id="l8"><h2>Conditional Probability &amp; Bayes&#x27; Theorem</h2><div class="lesson-body"><p>Computing probability in restricted sample spaces:</p>
+<div class="fchips">
+  <div class="fchip"><div class="fchip-top"><span class="fchip-label">Conditional</span><span class="badge b-given">GIVEN</span></div><code>P(A | B) = P(A ∩ B) / P(B)</code></div>
+  <div class="fchip"><div class="fchip-top"><span class="fchip-label">Multiplication Law</span><span class="badge b-given">GIVEN</span></div><code>P(A ∩ B) = P(B) · P(A | B)</code></div>
+  <div class="fchip"><div class="fchip-top"><span class="fchip-label">Bayes' Theorem</span><span class="badge b-derived">DERIVED</span></div><code>P(A | B) = [P(B | A) · P(A)] / P(B)</code></div>
+</div>
+<p>Events A and B are <b>independent</b> if and only if <code>P(A | B) = P(A)</code> or <code>P(A ∩ B) = P(A) · P(B)</code>. Two non-zero events cannot be both mutually exclusive and independent.</p></div></article><article class="note" id="l9"><h2>Random Variables: PMF, CDF &amp; Moments</h2><div class="lesson-body"><p>Mathematical characterization of discrete random variables:</p>
+<div class="fchips">
+  <div class="fchip"><div class="fchip-top"><span class="fchip-label">Expected Value E(X)</span><span class="badge b-given">GIVEN</span></div><code>E(X) = μ = Σ [x · f(x)]</code></div>
+  <div class="fchip"><div class="fchip-top"><span class="fchip-label">Variance Var(X)</span><span class="badge b-given">GIVEN</span></div><code>Var(X) = Σ [(x − μ)² · f(x)]</code></div>
+  <div class="fchip"><div class="fchip-top"><span class="fchip-label">Shortcut Variance</span><span class="badge b-derived">DERIVED</span></div><code>Var(X) = E(X²) − [E(X)]²</code></div>
+</div>
+<ul>
+  <li><b>PMF f(x):</b> <code>0 ≤ f(x) ≤ 1</code> and <code>Σ f(x) = 1</code>.</li>
+  <li><b>CDF F(x):</b> <code>F(x) = P(X ≤ x)</code>. Tail probability: <code>P(X > x) = 1 − F(x)</code>.</li>
+</ul></div></article><article class="note" id="l10"><h2>Linear Combinations &amp; i.i.d. Averages</h2><div class="lesson-body"><p>Scaling, shifting, and combining random variables:</p>
+<div class="tw"><table><thead><tr><th>Function</th><th>Expected Value</th><th>Variance</th></tr></thead><tbody><tr><td>Y = aX + b</td><td>a · E(X) + b</td><td>a² · Var(X)</td></tr><tr><td>Y = aX₁ + bX₂ (Independent)</td><td>a · E(X₁) + b · E(X₂)</td><td>a² · Var(X₁) + b² · Var(X₂)</td></tr><tr><td>Sum of n i.i.d. Variables</td><td>n · μ</td><td>n · σ²  (SD = σ√n)</td></tr><tr><td>Average of n i.i.d. Variables (X̄)</td><td>μ</td><td>σ² / n  (SD = σ / √n)</td></tr></tbody></table></div>
+<div class="callout c-trap"><div class="c-head">Variances Always Add</div><div class="c-body">For differences of independent variables <code>Y = X₁ − X₂</code>, variances still add: <code>Var(X₁ − X₂) = Var(X₁) + Var(X₂)</code> because <code>(−1)² = 1</code>.</div></div></div></article><div class="pn"><a href="descriptive-statistics.html">&larr; Descriptive Statistics</a><a href="discrete-probability-distributions.html">Discrete Probability Distributions &rarr;</a></div>
+<p class="foot">Independent, student-made revision notes. Not affiliated with or endorsed by IIM Bangalore.</p>
+</main>
+</body>
+</html>
